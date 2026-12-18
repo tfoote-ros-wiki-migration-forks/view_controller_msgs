@@ -17,7 +17,9 @@ through `apt-get` is easiest in most cases (note that installation of
 [rviz_animated_view_controller](https://index.ros.org/p/rviz_animated_view_controller)
 should install this package as a dependency automatically):
 
-{ }}}} { }}}}
+```
+sudo apt install ros-$ROS_DISTRO-view-controller-msgs
+```
 
 Systems for which no binary packages are available will have to build
 from source. See the relevant tutorials for more information.
